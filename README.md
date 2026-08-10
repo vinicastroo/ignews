@@ -1,17 +1,17 @@
 # ig.news
 
-Projeto de estudo do módulo de React.js do Ignite (Rocketseat), turma 2021, construído com Next.js. É um blog de notícias sobre o mundo React com conteúdo pago: a página inicial exibe o valor da assinatura (via Stripe) e permite fazer login com GitHub e assinar para ter acesso ao conteúdo exclusivo, com os dados de usuário/assinatura persistidos no FaunaDB.
+Study project from the React.js module of Ignite (Rocketseat), 2021 class, built with Next.js. It is a news blog about the React world with paid content: the home page displays the subscription price (via Stripe) and allows you to log in with GitHub and subscribe to get access to exclusive content, with user/subscription data persisted in FaunaDB.
 
-## Tecnologias
+## Technologies
 
 - Next.js
 - TypeScript
-- next-auth (login com GitHub)
-- Stripe (assinaturas e checkout)
+- next-auth (login with GitHub)
+- Stripe (subscriptions and checkout)
 - FaunaDB
 - Sass
 
-## Como rodar
+## How to run
 
 ```bash
 yarn install
